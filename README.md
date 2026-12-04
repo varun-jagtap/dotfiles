@@ -100,19 +100,3 @@ stow zsh
 ```
 
 ![ZSH Preview](./src/zsh_preview.png)
-
-## Sway
-
-⚠️The configurations are modified version of [Endeavour OS Sway](https://github.com/EndeavourOS-Community-Editions/sway). The official version of Endeavour OS sway should be installed. Configurations in this repository are just minor changes according my setup and not required to install at all.
-
-### Requirements
-
-- [Endeavour OS Sway](https://github.com/EndeavourOS-Community-Editions/sway)
-
-To install execute
-
-```
-stow sway
-```
-
-![Sway Preview](./src/sway_preview.png)
