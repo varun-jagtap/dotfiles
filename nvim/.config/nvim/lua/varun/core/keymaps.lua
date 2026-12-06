@@ -13,7 +13,14 @@ keymap.set("i", "jk", "<ESC>", { desc = "Exit insert mode with jk" })
 keymap.set("n", "<leader>nh", ":nohl<CR>", { desc = "Clear search highlights" })
 
 -- delete single character without copying into register
--- keymap.set("n", "x", '"_x')
+keymap.set({ "n", "v" }, "d", '"_d', { desc = "Delete without yanking" })
+keymap.set("n", "dd", '"_dd', { desc = "Delete line without yanking" })
+keymap.set("n", "D", '"_D', { desc = "Delete to end of line without yanking" })
+keymap.set({ "n", "v" }, "x", '"_x', { desc = "Delete char without yanking" })
+keymap.set({ "n", "v" }, "X", '"_X', { desc = "Delete char before cursor without yanking" })
+keymap.set({ "n", "v" }, "c", '"_c', { desc = "Change without yanking" })
+keymap.set({ "n", "v" }, "C", '"_C', { desc = "Change to end of line without yanking" })
+keymap.set({ "n", "v" }, "s", '"_s', { desc = "Substitute char without yanking" })
 
 -- increment/decrement numbers
 keymap.set("n", "<leader>+", "<C-a>", { desc = "Increment number" }) -- increment
