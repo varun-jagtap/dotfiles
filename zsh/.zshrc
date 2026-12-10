@@ -31,7 +31,7 @@ alias ls="eza --icons=always"
 alias lls="eza -lhg"
 
 # EXPORTS
-export PATH=$PATH:/opt/metasploit-framework/bin:~/.local/bin:~/.cargo/bin:/home/varun/bin
+export PATH=$PATH:~/.local/bin:~/.cargo/bin
 # export XDG_RUNTIME_DIR=/run/user/$(id -u)
 export WORDCHARS="${WORDCHARS//\/}" # Remove / from wordchars
 export BAT_THEME="base16"
@@ -50,10 +50,6 @@ setopt hist_verify
 # Completion setup
 autoload -Uz compinit
 compinit
-
-# Terraform completion
-autoload -U +X bashcompinit && bashcompinit
-complete -o nospace -C /usr/bin/terraform terraform
 
 # Ansible completion
 eval $(register-python-argcomplete ansible)
