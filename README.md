@@ -90,6 +90,8 @@ Install themes and plugins by pressing `[CTRL + a] + I`.
 
 For an introduction to tmux key bindings, watch the [tmux configuration video](https://youtu.be/U-omALWIBos).
 
+![Tmux Preview](./src/tmux_preview.png)
+
 ## ZSH
 
 ### Requirements
