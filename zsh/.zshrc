@@ -21,10 +21,10 @@ alias fzf="fzf --preview 'bat --style=numbers --color=always'"
 # DOCKER CONTAINERS
 
 # KALI LINUX
-alias kali="sudo docker exec -it -u varun -w /home/varun kali zsh"
+# alias kali="sudo docker exec -it -u varun -w /home/varun kali zsh"
 
 # BLACKARCH
-alias blackarch="sudo docker exec -it -u varun -w /home/varun blackarch zsh"
+# alias blackarch="sudo docker exec -it -u varun -w /home/varun blackarch zsh"
 
 # ---- Eza (better ls) -----
 alias ls="eza --icons=always"
